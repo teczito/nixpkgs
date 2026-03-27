@@ -6,10 +6,10 @@
 }:
 let
   pname = "saleae-logic-2";
-  version = "2.4.40";
+  version = "2.4.43";
   src = fetchurl {
     url = "https://downloads2.saleae.com/logic2/Logic-${version}-linux-x64.AppImage";
-    hash = "sha256-TG7fH8b0L/O8RjlMB3QJM3/8my49uBX2RwufrVWDgpI=";
+    hash = "sha256-SwYMZG+o3BzSIb0YMqqiRXkKO3buzxCBCRuTZYB16T4=";
   };
   desktopItem = makeDesktopItem {
     name = "saleae-logic-2";
